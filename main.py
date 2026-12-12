@@ -395,3 +395,18 @@ def search_advisories(
     ]
     scored.sort(key=lambda hit: (-hit["score"], hit["id"]))   # best score first, ties by id
     return scored[:top_k]
+
+
+# ---------- deployment only: serve the web pages from the same address ----------
+import os
+
+from fastapi.responses import RedirectResponse
+from fastapi.staticfiles import StaticFiles
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse("/dashboard.html")
+
+
+app.mount("/", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "web"), html=True), name="web")

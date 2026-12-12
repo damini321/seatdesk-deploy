@@ -1,5 +1,5 @@
 // api.js: the API base address and the functions that call fetch.
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "";
 
 function apiGetTrips(query) {
   return fetch(API_BASE + "/trips" + query).then(res => res.json());
