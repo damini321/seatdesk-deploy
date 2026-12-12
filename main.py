@@ -406,7 +406,7 @@ from fastapi.staticfiles import StaticFiles
 
 @app.get("/", include_in_schema=False)
 def home():
-    return RedirectResponse("/dashboard.html")
+    return RedirectResponse("/home.html")
 
 
 app.mount("/", StaticFiles(directory=os.path.join(os.path.dirname(__file__), "web"), html=True), name="web")

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SeatDesk - Intercity bus seat booking</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="brand">SeatDesk <span class="tagline">Corridor booking desk</span></div>
+    <div class="nav-user">
+      <a href="dashboard.html" class="link-btn btn btn-outline btn-small">Browse trips</a>
+      <a href="dashboard.html" id="nav-signin" class="link-btn btn btn-outline btn-small">Sign in</a>
+      <a href="register.html" id="nav-register" class="link-btn btn btn-accent btn-small">Register</a>
+      <a href="dashboard.html" id="nav-dashboard" class="link-btn btn btn-accent btn-small hidden">My dashboard</a>
+    </div>
+  </nav>
+
+  <header class="home-hero">
+    <div class="home-hero-inner">
+      <h1>Find your seat, hold it in one tap</h1>
+      <p>See live seats left on every intercity trip, hold a seat in seconds, and get a fair refund if your plans change.</p>
+      <div class="hero-actions">
+        <a href="dashboard.html" class="link-btn btn btn-primary">Browse trips</a>
+        <a href="register.html" class="link-btn btn btn-outline">Create account</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="stats">
+      <div class="stat"><strong>10</strong><span>routes</span></div>
+      <div class="stat"><strong>40</strong><span>upcoming trips</span></div>
+      <div class="stat"><strong>3</strong><span>bus types</span></div>
+      <div class="stat"><strong>15 min</strong><span>hold time for unpaid seats</span></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Why SeatDesk</h2>
+    <div class="feature-grid">
+      <article class="feature-card">
+        <h3>Live seats left</h3>
+        <p>Every trip shows how many seats are really available, so you never plan around a full bus.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Hold, pay, cancel</h3>
+        <p>Hold seats first, pay when you are ready, and cancel from your bookings with a clear refund.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Secure sign-in</h3>
+        <p>Passwords are stored as hashes and every booking action is checked on the server.</p>
+      </article>
+      <article class="feature-card">
+        <h3>Search that fits</h3>
+        <p>Filter by origin, destination and maximum fare, and pick 1 to 6 seats per booking.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="step-no">1</span><h3>Search</h3><p>Browse trips without an account.</p></div>
+      <div class="step"><span class="step-no">2</span><h3>Book</h3><p>Pick your seats. Sign in or create an account when you book.</p></div>
+      <div class="step"><span class="step-no">3</span><h3>Pay or cancel</h3><p>Manage everything from My bookings.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Refund policy</h2>
+    <div class="refund">
+      <table>
+        <thead><tr><th>Cancel before departure</th><th>Refund</th></tr></thead>
+        <tbody>
+          <tr><td>24 hours or more</td><td>90 percent</td></tr>
+          <tr><td>12 to 24 hours</td><td>50 percent</td></tr>
+          <tr><td>Less than 12 hours</td><td>No refund</td></tr>
+          <tr><td>Held seat, not yet paid</td><td>Nothing was charged</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="home-footer">
+    <p>SeatDesk is a demo project. All data is synthetic and all amounts are in INR.</p>
+    <p><a href="/docs">API documentation</a></p>
+  </footer>
+<script src="js/home.js"></script>
+</body>
+</html>
